@@ -1,10 +1,20 @@
 {
-  "version": "1.4.43",
-  "date": "2026-11-25",
-  "url": "https://github.com/luci3alin/nexbar-updates/releases/download/v1.4.43/NexBar-Setup-1.4.43.exe",
-  "msiUrl": "https://github.com/luci3alin/nexbar-updates/releases/download/v1.4.43/NexBar-Setup-1.4.43.msi",
-  "notes": "Restored live Liquid Glass transparency over Discord, browsers, and open apps under both the dock and notifications, with smooth continuous backdrop updates.",
+  "version": "1.4.44",
+  "date": "2026-12-05",
+  "url": "https://github.com/luci3alin/nexbar-updates/releases/download/v1.4.44/NexBar-Setup-1.4.44.exe",
+  "msiUrl": "https://github.com/luci3alin/nexbar-updates/releases/download/v1.4.44/NexBar-Setup-1.4.44.msi",
+  "notes": "Restored full 240Hz+ monitor refresh rate across Liquid Glass, Frosted, and Midnight themes on Hybrid GPU / FreeSync laptops, and added wireless battery support for Attack Shark R5 Ultra, M5 Ultra, R6, R8, X11 Ultra, F1 Air, Lamzu, and WLMOUSE gaming mice.",
   "releases": [
+    {
+      "version": "1.4.44",
+      "date": "2026-12-05",
+      "title": "240Hz+ Liquid Glass Smoothness & Attack Shark R5 Ultra Wireless Battery",
+      "changes": [
+        "Restored full 240Hz+ native monitor refresh rate across Liquid Glass, Frosted, and Midnight themes on Hybrid GPU (AMD Radeon + NVIDIA Optimus) and FreeSync / G-Sync laptops by rendering glass shaders offscreen without DirectComposition MPO overlay swapchains.",
+        "Eliminated background DWM PrintWindow stalls when idle or moving windows above the dock via spatial dock-overlap WinEvent filtering, opaque full-cover occlusion culling, and adaptive DWM frame-time budgeting.",
+        "Added 2.4 GHz 8K wireless and USB-C battery support for Attack Shark R5 Ultra, M5 Ultra, R6, R8, X11 Ultra, and F1 Air, plus Lamzu and WLMOUSE gaming mice."
+      ]
+    },
     {
       "version": "1.4.43",
       "date": "2026-11-25",
